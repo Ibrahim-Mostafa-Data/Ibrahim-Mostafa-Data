@@ -1,15 +1,19 @@
 # Ebrahim Mostafa
 
-### Data Analyst · Financial Analytics · Excel · Power BI · SQL · Python · Tableau
+### Data Analyst · Financial Analyst · Odoo Specialist · QuickBooks · Excel · Power BI · SQL · Python · Tableau
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_%7C_Data_%26_Accounting-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-I turn raw business and financial data into interactive dashboards and clear recommendations that help teams make faster, better-informed decisions. As a **Commerce graduate with a strong finance and accounting background**, I combine financial statement analysis and financial modeling with hands-on analytics across Excel, SQL, Power BI, Python, and Tableau, backed by dedicated finance analytics projects such as **Financial-Performance-Analysis** (4,980 US companies across 11 sectors, 2014–2018).
+I turn raw business and financial data into interactive dashboards and clear recommendations that help teams make faster, better-informed decisions. As a **Commerce graduate with a strong finance and accounting background**, I combine financial statement analysis, financial modeling, budgeting, and forecasting with hands-on analytics across Excel, SQL, Power BI, Python, and Tableau, backed by dedicated finance analytics projects such as **Financial-Performance-Analysis** (4,980 US companies across 11 sectors, 2014–2018).
+
+I am also an **Odoo specialist** and build accounting systems from scratch in **Odoo, QuickBooks, and Excel**, ready for me or another accountant to run.
 
 📍 Based in Egypt · Open to relocate to Saudi Arabia  
 🔗 [LinkedIn](https://www.linkedin.com/in/ebrahim-mostafa-data-analysis/) · 📧 [ebrahim.mostafa.data@gmail.com](mailto:ebrahim.mostafa.data@gmail.com)
@@ -18,7 +22,17 @@ I turn raw business and financial data into interactive dashboards and clear rec
 
 ## Professional Summary
 
-Junior Data Analyst and **Commerce graduate** with a solid **finance and accounting background** and hands-on skills in Excel, SQL, Python, Power BI, and Tableau. I can step into data analysis, business intelligence, and financial analysis roles—analyzing financial statements, profitability, liquidity, leverage, and cash flow, engineering KPIs, and building finance-focused analytics projects that turn numbers into clear business recommendations. My work covers the full analytics workflow: cleaning data in Python, building star-schema models and DAX measures in Power BI, designing custom HTML/CSS/SVG visuals, and querying/auditing data with T-SQL.
+Junior Data and Financial Analyst and **Commerce graduate** with a solid **finance and accounting background** and hands-on skills in Excel, SQL, Python, Power BI, Tableau, QuickBooks, and Odoo. I can step into data analysis, business intelligence, financial analysis, and accounting roles—analyzing financial statements, profitability, liquidity, leverage, and cash flow, preparing budgets and forecasts, engineering KPIs, and building finance-focused analytics projects that turn numbers into clear business recommendations. My accounting foundation covers the full accounting cycle and accounting standards, and my analytics work covers the full workflow: cleaning data in Python, building star-schema models and DAX measures in Power BI, designing custom HTML/CSS/SVG visuals, and querying/auditing data with T-SQL.
+
+---
+
+## Accounting Systems
+
+| Tool | What I Do |
+|---|---|
+| **Odoo (Specialist)** | Full setup and development from scratch: chart of accounts, taxes, asset depreciation, customers, reports, data import and export |
+| **QuickBooks** | Company setup from scratch, accounts, day-to-day accounting, reports, data import and export |
+| **Excel for Accounting** | Accounting systems built from scratch for daily bookkeeping, financial reports, data import and export |
 
 ---
 
@@ -26,12 +40,15 @@ Junior Data Analyst and **Commerce graduate** with a solid **finance and account
 
 | Category | Tools & Techniques |
 |---|---|
-| **Financial Analysis** | 3-statement analysis, margins (Gross, Operating, Net, EBITDA), ROE and ROA, liquidity (Current, Quick, Cash Ratio, Working Capital), leverage (Debt-to-Equity, Interest Coverage), cash flow (FCF, FCF Margin, CapEx), YoY and trend analysis |
+| **Financial Analysis** | 3-statement analysis, margins (Gross, Operating, Net, EBITDA), ROE and ROA, liquidity (Current, Quick, Cash Ratio, Working Capital), leverage (Debt-to-Equity, Interest Coverage), cash flow and cash analysis (FCF, FCF Margin, CapEx), YoY and trend analysis |
+| **Planning** | Budgeting, financial forecasting |
+| **Accounting** | Accounting fundamentals, full accounting cycle, accounting standards |
 | **Excel** | PivotTables, Slicers, XLOOKUP/VLOOKUP, Power Query, Power Pivot, DAX, interactive dashboards |
 | **Business Intelligence** | Power BI (DAX, Star Schema, Time Intelligence, custom HTML/CSS/SVG visuals), Tableau, KPI dashboards, data storytelling |
 | **Databases** | SQL Server, T-SQL (JOINs, CTEs, Views, Subqueries), data-quality audits |
 | **Programming** | Python (Pandas, NumPy, Matplotlib, Seaborn), EDA, IQR outlier detection |
 | **Data Preparation** | ETL, data cleaning, data validation |
+| **Soft Skills** | Attention to detail, analytical thinking, problem solving, communication, time management |
 | **Languages** | Arabic (native) · English (intermediate, comfortable with technical terminology) |
 
 ---
