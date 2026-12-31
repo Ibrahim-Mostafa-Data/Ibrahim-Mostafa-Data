@@ -1,15 +1,15 @@
 # Ebrahim Mostafa
 
-### Data Analyst · Financial Analyst · Odoo Specialist · QuickBooks · Excel · Power BI · SQL · Python · Tableau
+### Data Analyst · Financial Analyst · Excel · Power BI · SQL · Python · Tableau · Odoo Specialist · QuickBooks
 
 ![Excel](https://img.shields.io/badge/Excel_%7C_Data_%26_Accounting-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
 
 I turn raw business and financial data into interactive dashboards and clear recommendations that help teams make faster, better-informed decisions. As a **Commerce graduate with a strong finance and accounting background**, I combine financial statement analysis, financial modeling, budgeting, and forecasting with hands-on analytics across Excel, SQL, Power BI, Python, and Tableau, backed by dedicated finance analytics projects such as **Financial-Performance-Analysis** (4,980 US companies across 11 sectors, 2014–2018).
 
@@ -26,6 +26,19 @@ Junior Data and Financial Analyst and **Commerce graduate** with a solid **finan
 
 ---
 
+## Data Analytics
+
+| Tool | What I Do |
+|---|---|
+| **Excel** | Data cleaning, PivotTables, Power Query, Power Pivot, dashboards |
+| **Power BI** | Data modeling, DAX measures, interactive dashboards |
+| **SQL** | Querying, joining, and auditing data with T-SQL |
+| **Python** | Data cleaning, exploratory analysis, visualization |
+| **Tableau** | Interactive dashboards and data storytelling |
+| **Artificial Intelligence** | Using AI tools to support data analysis |
+
+---
+
 ## Accounting Systems
 
 | Tool | What I Do |
@@ -33,6 +46,7 @@ Junior Data and Financial Analyst and **Commerce graduate** with a solid **finan
 | **Odoo (Specialist)** | Full setup and development from scratch: chart of accounts, taxes, asset depreciation, customers, reports, data import and export |
 | **QuickBooks** | Company setup from scratch, accounts, day-to-day accounting, reports, data import and export |
 | **Excel for Accounting** | Accounting systems built from scratch for daily bookkeeping, financial reports, data import and export |
+| **Artificial Intelligence** | Using AI tools to support accounting work |
 
 ---
 
